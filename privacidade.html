@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farol — Política de Privacidade</title>
+<style>
+  :root { color-scheme: light dark; --ink:#141413; --muted:#6e6e6a; --bg:#f6f6f4; --card:#fff; --line:#e2e2de; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#f2f2f0; --muted:#8e8e93; --bg:#0f0f10; --card:#171719; --line:#28282c; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system, system-ui, "Segoe UI", sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:40px 20px 64px; }
+  h1 { font-size:28px; letter-spacing:-.02em; margin:0 0 4px; }
+  h2 { font-size:18px; margin:32px 0 8px; }
+  p, li { color:var(--ink); }
+  .muted { color:var(--muted); font-size:14px; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin:16px 0; }
+  a { color:inherit; }
+  hr { border:0; border-top:1px solid var(--line); margin:40px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Política de Privacidade do Farol</h1>
+  <p class="muted">Última atualização: 26 de dezembro de 2026</p>
+
+  <div class="box">
+    <strong>Em resumo:</strong> o Farol não tem contas, não tem publicidade, não usa ferramentas de análise e não envia os seus dados para nenhum servidor. O que guarda fica no seu telemóvel.
+  </div>
+
+  <h2>Quem é o responsável</h2>
+  <p>O Farol é desenvolvido por Pedro Bessa, em Portugal. Contacto: <a href="mailto:bessa%2Bfarol@mail.grokbot.com">bessa+farol@mail.grokbot.com</a>.</p>
+
+  <h2>Que dados o Farol trata, e onde ficam</h2>
+  <ul>
+    <li><strong>Cofre SOS</strong> (nome, números do Cartão de Cidadão e de utente do SNS, grupo sanguíneo, alergias, medicação, contactos de emergência, notas; só o que decidir preencher): guardado <em>apenas neste telemóvel</em>, cifrado. A chave fica no Keychain do iPhone e o cofre abre com Face ID, Touch ID ou o código do telemóvel. Não é enviado para lado nenhum, a não ser que crie e partilhe uma cópia de segurança protegida por frase-passe.</li>
+    <li><strong>Plano da família, lista do kit e preferências</strong> (idioma, modo crise): guardados apenas neste telemóvel.</li>
+    <li><strong>Localização</strong>: usada no telemóvel para mostrar hospitais e bombeiros mais próximos e, se o pedir, para preencher um ponto de encontro da família. Não é guardada num servidor. Só sai do telemóvel se enviar um SOS, um aviso ou uma mensagem à família, ou se partilhar um código de família com pontos de encontro (ver abaixo).</li>
+    <li><strong>Identidade Farol</strong>: um par de chaves criptográficas aleatórias, criado no telemóvel, que não tem o seu nome nem o seu número. Serve para assinar avisos e para que só a sua família leia as mensagens privadas.</li>
+  </ul>
+
+  <h2>Mensagens por Bluetooth (sem rede)</h2>
+  <p>O Farol pode enviar mensagens de telemóvel em telemóvel por Bluetooth, sem internet, para quem tiver o Farol por perto:</p>
+  <ul>
+    <li><strong>SOS e avisos para a vizinhança</strong> são públicos: qualquer pessoa com o Farol por perto os pode ler. Um SOS inclui a sua posição, se a localização estiver ativa, para que o possam encontrar.</li>
+    <li><strong>Mensagens para a família</strong> são cifradas de ponta a ponta. Só os familiares que emparelhou por código os conseguem ler; os telemóveis pelo caminho apenas as reencaminham.</li>
+  </ul>
+  <p>Estas mensagens não passam por nenhum servidor do Farol.</p>
+
+  <h2>Assistente</h2>
+  <p>As respostas do assistente são calculadas no telemóvel a partir dos guias oficiais incluídos na app. Em iPhones com Apple Intelligence, o resumo é escrito pelo modelo da Apple <em>no próprio aparelho</em>; as perguntas não são enviadas para a internet pelo Farol.</p>
+
+  <h2>Se nos escrever</h2>
+  <p>Se nos enviar um email ou usar «Bloquear e denunciar» num aviso, recebemos o seu endereço e o que estiver na mensagem. Numa denúncia, a app prepara um email com o texto do aviso, a chave pública de quem o enviou e a hora; só é enviado se carregar em Enviar. Usamos estes dados apenas para lhe responder e tratar o pedido, e apagamo-los quando deixarem de ser precisos ou quando nos pedir.</p>
+
+  <h2>Serviços de terceiros</h2>
+  <ul>
+    <li><strong>Mapa da Apple</strong>: se o mapa offline não estiver disponível, o Farol mostra o mapa da Apple, que descarrega imagens do mapa a partir dos servidores da Apple. Aplica-se a <a href="https://www.apple.com/legal/privacy/">política de privacidade da Apple</a>.</li>
+    <li><strong>Mapas, Telefone e Partilhar</strong>: se tocar em "Abrir caminho no Mapas", "Ligar 112" ou partilhar um código de família, é a app correspondente do iPhone que trata o pedido.</li>
+  </ul>
+
+  <p>Esta página está alojada no GitHub Pages, que pode registar o endereço IP de quem a visita (<a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">privacidade do GitHub</a>). A app não o contacta, a não ser que abra esta página a partir dela.</p>
+
+  <h2>O que o Farol não faz</h2>
+  <ul>
+    <li>Não recolhe dados para análise, publicidade ou rastreio.</li>
+    <li>Não vende nem partilha dados com terceiros.</li>
+    <li>Não pede conta, email ou número de telefone.</li>
+  </ul>
+
+  <h2>Os seus direitos</h2>
+  <p>Como os dados ficam no seu telemóvel, controla-os diretamente: pode apagá-los na app ou apagando a app. Para qualquer questão sobre privacidade, incluindo os direitos previstos no RGPD, contacte <a href="mailto:bessa%2Bfarol@mail.grokbot.com">bessa+farol@mail.grokbot.com</a>.</p>
+
+  <h2>Crianças</h2>
+  <p>O Farol não recolhe dados de ninguém, incluindo crianças.</p>
+
+  <h2>Alterações</h2>
+  <p>Se esta política mudar, a nova versão é publicada nesta página com a data atualizada.</p>
+
+  <hr>
+
+  <h1 id="en">Farol Privacy Policy (English)</h1>
+  <p class="muted">Last updated: 26 December 2026</p>
+  <div class="box"><strong>In short:</strong> Farol has no accounts, no ads and no analytics, and sends none of your data to any server. What you store stays on your phone.</div>
+  <p><strong>Controller:</strong> Pedro Bessa, Portugal — <a href="mailto:bessa%2Bfarol@mail.grokbot.com">bessa+farol@mail.grokbot.com</a>.</p>
+  <p><strong>Stored only on your phone:</strong> SOS Vault (name, citizen card and health service numbers, blood type, allergies, medication, emergency contacts and notes, only what you choose to fill in; encrypted; key in the iPhone Keychain; opens with Face ID, Touch ID or passcode), family plan, kit list and settings. <strong>Location</strong> is used on the phone to show nearby hospitals and fire stations; it only leaves the phone inside an SOS, notice or family message you choose to send, or a family code you share. <strong>Farol identity:</strong> random cryptographic keys created on the phone, not linked to your name or number.</p>
+  <p><strong>Bluetooth messages:</strong> SOS and neighbourhood notices are public to nearby Farol users (an SOS includes your position if location is on). Family messages are end-to-end encrypted and readable only by relatives you paired. No Farol server is involved.</p>
+  <p><strong>Assistant:</strong> answers are computed on the phone from the official guides bundled in the app; on iPhones with Apple Intelligence, summaries are written by Apple's on-device model. Farol does not send your questions to the internet.</p>
+  <p><strong>Third parties:</strong> if the offline map is unavailable, Farol shows Apple's map, which downloads map imagery from Apple (Apple's privacy policy applies). Opening directions, calling 112 or sharing a family code is handled by the iPhone's own apps.</p>
+  <p><strong>If you write to us:</strong> when you email us or use "Block and report", we receive your address and the contents of the message. A report is an email prepared by the app with the notice text, the sender's public key and the time; it is only sent if you press Send. We use this only to reply and handle your request, and delete it when it is no longer needed or when you ask.</p>
+  <p><strong>This page</strong> is hosted on GitHub Pages, which may log visitors' IP addresses (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>).</p>
+  <p>Farol does not collect data for analytics, advertising or tracking, and does not sell or share data. You control your data directly on your phone; for any privacy question, including GDPR rights, contact <a href="mailto:bessa%2Bfarol@mail.grokbot.com">bessa+farol@mail.grokbot.com</a>.</p>
+</main>
+</body>
+</html>
